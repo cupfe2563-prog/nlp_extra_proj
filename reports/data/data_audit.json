@@ -1,0 +1,64 @@
+{
+  "documents": 288,
+  "pairs": 144,
+  "expected_pairs": 144,
+  "excluded_source_ids": [],
+  "by_label": {
+    "0": 144,
+    "1": 144
+  },
+  "by_language": {
+    "en": 144,
+    "ru": 144
+  },
+  "by_generator": {
+    "human": 144,
+    "muse-ember-1.1": 48,
+    "nemotron-3-ultra": 48,
+    "nemotron-3-nano-omni": 48
+  },
+  "by_split": {
+    "train": 204,
+    "val": 44,
+    "test": 40
+  },
+  "families": [
+    "muse",
+    "nemotron"
+  ],
+  "generation_types": [
+    "continue",
+    "rewrite",
+    "summary",
+    "topic"
+  ],
+  "confounder_total_variation": {
+    "lang": 0.0,
+    "domain": 0.0,
+    "source_id": 0.0,
+    "pair_type": 0.0
+  },
+  "length_ratio": {
+    "count": 144.0,
+    "mean": 1.0141838639408747,
+    "std": 0.1736513753605833,
+    "min": 0.6605042016806723,
+    "25%": 0.890616875303953,
+    "50%": 1.006938378716378,
+    "75%": 1.1479734324192805,
+    "max": 1.3831967213114753
+  },
+  "length_ks_statistic": 0.05555555555555558,
+  "metadata_only_validation_roc_auc": 0.5444214876033058,
+  "metadata_diagnostic_features": [
+    "length",
+    "lines",
+    "headings",
+    "lists",
+    "code",
+    "lang"
+  ],
+  "cc_documents": 13400,
+  "group_leakage": false,
+  "status": "complete"
+}

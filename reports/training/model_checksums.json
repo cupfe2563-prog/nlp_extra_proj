@@ -1,0 +1,27 @@
+[
+  {
+    "path": "models/classifiers/fold_0.joblib",
+    "bytes": 5317834,
+    "sha256": "17e3035f50896a1e600b5d77f64150addee7670c582e3c129742cf03087ab536"
+  },
+  {
+    "path": "models/classifiers/fold_1.joblib",
+    "bytes": 5981422,
+    "sha256": "3b688e13f131ae223e7afa9525053058d639b4cb795db3f4513daefe58875545"
+  },
+  {
+    "path": "models/classifiers/fold_2.joblib",
+    "bytes": 5288050,
+    "sha256": "0f091b252501253b54407c1dc380d21e68f2bf1600b4931d53b6c4319f5afd7c"
+  },
+  {
+    "path": "models/classifiers/selection.json",
+    "bytes": 386,
+    "sha256": "4fdba786c66c55aba936142c05ea3f61e618c3724445372b3f8d7f3f43f81e8d"
+  },
+  {
+    "path": "models/encoder/model.safetensors",
+    "bytes": 470641600,
+    "sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "documents": 13400,
+  "fold_models": 3,
+  "seconds": 69.724,
+  "device": "cpu",
+  "api_calls": 0,
+  "fold_thresholds": [
+    0.6046778874593678,
+    0.4917006901776942,
+    0.6642698577117913
+  ],
+  "deployed_threshold": 0.5868828117829511
+}

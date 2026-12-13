@@ -1,0 +1,8 @@
+{
+  "documents": 4401,
+  "public": 4113,
+  "paired_test": 40,
+  "max_input_chars": 6000,
+  "empty_inputs": 0,
+  "group_leakage": false
+}

@@ -1,0 +1,534 @@
+[
+  {
+    "dump": "CC-MAIN-2018-05",
+    "offset": 171644825,
+    "requested": 100,
+    "total_in_dump": 266168534,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-05_171644825.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-05",
+    "offset": 29885207,
+    "requested": 100,
+    "total_in_dump": 266168534,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-05_29885207.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-05",
+    "offset": 6713773,
+    "requested": 100,
+    "total_in_dump": 266168534,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-05_6713773.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-05",
+    "offset": 199058447,
+    "requested": 100,
+    "total_in_dump": 266168534,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-05_199058447.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-30",
+    "offset": 147655242,
+    "requested": 100,
+    "total_in_dump": 276614606,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-30_147655242.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-30",
+    "offset": 131475314,
+    "requested": 100,
+    "total_in_dump": 276614606,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-30_131475314.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-30",
+    "offset": 119835355,
+    "requested": 100,
+    "total_in_dump": 276614606,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-30_119835355.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-30",
+    "offset": 74913853,
+    "requested": 100,
+    "total_in_dump": 276614606,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-30_74913853.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-51",
+    "offset": 197694986,
+    "requested": 100,
+    "total_in_dump": 265141407,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-51_197694986.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-51",
+    "offset": 27513338,
+    "requested": 100,
+    "total_in_dump": 265141407,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-51_27513338.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-51",
+    "offset": 181650134,
+    "requested": 100,
+    "total_in_dump": 265141407,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-51_181650134.json"
+  },
+  {
+    "dump": "CC-MAIN-2018-51",
+    "offset": 198821483,
+    "requested": 100,
+    "total_in_dump": 265141407,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-51_198821483.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-04",
+    "offset": 146395715,
+    "requested": 100,
+    "total_in_dump": 233593100,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-04_146395715.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-04",
+    "offset": 23337464,
+    "requested": 100,
+    "total_in_dump": 233593100,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-04_23337464.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-04",
+    "offset": 158509126,
+    "requested": 100,
+    "total_in_dump": 233593100,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-04_158509126.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-04",
+    "offset": 113258777,
+    "requested": 100,
+    "total_in_dump": 233593100,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-04_113258777.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-30",
+    "offset": 8531599,
+    "requested": 100,
+    "total_in_dump": 219188268,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-30_8531599.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-30",
+    "offset": 7998630,
+    "requested": 100,
+    "total_in_dump": 219188268,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-30_7998630.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-30",
+    "offset": 25151125,
+    "requested": 100,
+    "total_in_dump": 219188268,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-30_25151125.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-30",
+    "offset": 58690184,
+    "requested": 100,
+    "total_in_dump": 219188268,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-30_58690184.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-51",
+    "offset": 62454433,
+    "requested": 100,
+    "total_in_dump": 187815292,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-51_62454433.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-51",
+    "offset": 135655277,
+    "requested": 100,
+    "total_in_dump": 187815292,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-51_135655277.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-51",
+    "offset": 161603172,
+    "requested": 100,
+    "total_in_dump": 187815292,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-51_161603172.json"
+  },
+  {
+    "dump": "CC-MAIN-2019-51",
+    "offset": 7123195,
+    "requested": 100,
+    "total_in_dump": 187815292,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-51_7123195.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-05",
+    "offset": 150658074,
+    "requested": 100,
+    "total_in_dump": 252571341,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-05_150658074.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-05",
+    "offset": 53375074,
+    "requested": 100,
+    "total_in_dump": 252571341,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-05_53375074.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-05",
+    "offset": 192205051,
+    "requested": 100,
+    "total_in_dump": 252571341,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-05_192205051.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-05",
+    "offset": 174452024,
+    "requested": 100,
+    "total_in_dump": 252571341,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-05_174452024.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-29",
+    "offset": 188260488,
+    "requested": 100,
+    "total_in_dump": 256329506,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-29_188260488.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-29",
+    "offset": 146281615,
+    "requested": 100,
+    "total_in_dump": 256329506,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-29_146281615.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-29",
+    "offset": 112613994,
+    "requested": 100,
+    "total_in_dump": 256329506,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-29_112613994.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-29",
+    "offset": 59174078,
+    "requested": 100,
+    "total_in_dump": 256329506,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-29_59174078.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-50",
+    "offset": 120583634,
+    "requested": 100,
+    "total_in_dump": 220626387,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-50_120583634.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-50",
+    "offset": 158179802,
+    "requested": 100,
+    "total_in_dump": 220626387,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-50_158179802.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-50",
+    "offset": 74676249,
+    "requested": 100,
+    "total_in_dump": 220626387,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-50_74676249.json"
+  },
+  {
+    "dump": "CC-MAIN-2020-50",
+    "offset": 217279832,
+    "requested": 100,
+    "total_in_dump": 220626387,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-50_217279832.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-04",
+    "offset": 3488995,
+    "requested": 100,
+    "total_in_dump": 292701066,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-04_3488995.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-04",
+    "offset": 85716440,
+    "requested": 100,
+    "total_in_dump": 292701066,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-04_85716440.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-04",
+    "offset": 226889378,
+    "requested": 100,
+    "total_in_dump": 292701066,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-04_226889378.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-04",
+    "offset": 182670606,
+    "requested": 100,
+    "total_in_dump": 292701066,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-04_182670606.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-25",
+    "offset": 74590520,
+    "requested": 100,
+    "total_in_dump": 214287869,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-25_74590520.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-25",
+    "offset": 41736211,
+    "requested": 100,
+    "total_in_dump": 214287869,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-25_41736211.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-25",
+    "offset": 57797847,
+    "requested": 100,
+    "total_in_dump": 214287869,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-25_57797847.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-25",
+    "offset": 204948894,
+    "requested": 100,
+    "total_in_dump": 214287869,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-25_204948894.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-49",
+    "offset": 90353911,
+    "requested": 100,
+    "total_in_dump": 205878437,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-49_90353911.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-49",
+    "offset": 27436862,
+    "requested": 100,
+    "total_in_dump": 205878437,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-49_27436862.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-49",
+    "offset": 24896273,
+    "requested": 100,
+    "total_in_dump": 205878437,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-49_24896273.json"
+  },
+  {
+    "dump": "CC-MAIN-2021-49",
+    "offset": 101985959,
+    "requested": 100,
+    "total_in_dump": 205878437,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-49_101985959.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-05",
+    "offset": 25962105,
+    "requested": 100,
+    "total_in_dump": 260142986,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-05_25962105.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-05",
+    "offset": 96362792,
+    "requested": 100,
+    "total_in_dump": 260142986,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-05_96362792.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-05",
+    "offset": 227497537,
+    "requested": 100,
+    "total_in_dump": 260142986,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-05_227497537.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-05",
+    "offset": 92329911,
+    "requested": 100,
+    "total_in_dump": 260142986,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-05_92329911.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-33",
+    "offset": 162061472,
+    "requested": 100,
+    "total_in_dump": 214889547,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-33_162061472.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-33",
+    "offset": 71006778,
+    "requested": 100,
+    "total_in_dump": 214889547,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-33_71006778.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-33",
+    "offset": 11663638,
+    "requested": 100,
+    "total_in_dump": 214889547,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-33_11663638.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-33",
+    "offset": 195885885,
+    "requested": 100,
+    "total_in_dump": 214889547,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-33_195885885.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-49",
+    "offset": 246651852,
+    "requested": 100,
+    "total_in_dump": 307923482,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-49_246651852.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-49",
+    "offset": 287885264,
+    "requested": 100,
+    "total_in_dump": 307923482,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-49_287885264.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-49",
+    "offset": 67015535,
+    "requested": 100,
+    "total_in_dump": 307923482,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-49_67015535.json"
+  },
+  {
+    "dump": "CC-MAIN-2022-49",
+    "offset": 203224098,
+    "requested": 100,
+    "total_in_dump": 307923482,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-49_203224098.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-06",
+    "offset": 42305533,
+    "requested": 100,
+    "total_in_dump": 306801677,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-06_42305533.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-06",
+    "offset": 296374558,
+    "requested": 100,
+    "total_in_dump": 306801677,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-06_296374558.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-06",
+    "offset": 157398888,
+    "requested": 100,
+    "total_in_dump": 306801677,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-06_157398888.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-06",
+    "offset": 194151326,
+    "requested": 100,
+    "total_in_dump": 306801677,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-06_194151326.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-23",
+    "offset": 103234149,
+    "requested": 100,
+    "total_in_dump": 306458022,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-23_103234149.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-23",
+    "offset": 37342138,
+    "requested": 100,
+    "total_in_dump": 306458022,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-23_37342138.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-23",
+    "offset": 24601779,
+    "requested": 100,
+    "total_in_dump": 306458022,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-23_24601779.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-23",
+    "offset": 122351953,
+    "requested": 100,
+    "total_in_dump": 306458022,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-23_122351953.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-50",
+    "offset": 155363977,
+    "requested": 100,
+    "total_in_dump": 318232487,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-50_155363977.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-50",
+    "offset": 42837990,
+    "requested": 100,
+    "total_in_dump": 318232487,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-50_42837990.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-50",
+    "offset": 124978655,
+    "requested": 100,
+    "total_in_dump": 318232487,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-50_124978655.json"
+  },
+  {
+    "dump": "CC-MAIN-2023-50",
+    "offset": 54224730,
+    "requested": 100,
+    "total_in_dump": 318232487,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-50_54224730.json"
+  },
+  {
+    "dump": "CC-MAIN-2024-10",
+    "offset": 204078714,
+    "requested": 100,
+    "total_in_dump": 275924241,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2024-10_204078714.json"
+  },
+  {
+    "dump": "CC-MAIN-2024-10",
+    "offset": 149235943,
+    "requested": 100,
+    "total_in_dump": 275924241,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2024-10_149235943.json"
+  },
+  {
+    "dump": "CC-MAIN-2024-10",
+    "offset": 243422802,
+    "requested": 100,
+    "total_in_dump": 275924241,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2024-10_243422802.json"
+  },
+  {
+    "dump": "CC-MAIN-2024-10",
+    "offset": 195867784,
+    "requested": 100,
+    "total_in_dump": 275924241,
+    "cache": "data/raw/external/fineweb_en_pages/CC-MAIN-2024-10_195867784.json"
+  }
+]

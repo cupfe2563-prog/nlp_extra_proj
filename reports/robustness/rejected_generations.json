@@ -1,0 +1,527 @@
+[
+  {
+    "id": "ood_llm_ood_human_19a9f85183112636eebd",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_30f8825b9c169b07bbdd",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_3767c98c4b1e08969276",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_3cb0e6d36ff3a8ed4cbd",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_19a9f85183112636eebd",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.3456742010911925
+  },
+  {
+    "id": "ood_llm_ood_human_30f8825b9c169b07bbdd",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.5581947743467933
+  },
+  {
+    "id": "ood_llm_ood_human_3767c98c4b1e08969276",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_3cb0e6d36ff3a8ed4cbd",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_19a9f85183112636eebd",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_30f8825b9c169b07bbdd",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_3767c98c4b1e08969276",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_3cb0e6d36ff3a8ed4cbd",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "human_rewrite_human_web_d0a7a2bdc3048134def52183",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "human_rewrite_human_web_2fa08216869241400e35af18",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "human_rewrite_human_web_36a4ef1caff0d81ff6d8ffd4",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "human_rewrite_human_web_42e41cc3211c43bdaeef292c",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "human_rewrite_human_web_43d591570f859622058710fd",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_53d2263938b595d3d668",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_c9f1398cfced3e0e05b0",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_d4839eda2ed59abbe0a4",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_d4839eda2ed59abbe0a4",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_d4839eda2ed59abbe0a4",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_d4839eda2ed59abbe0a4",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_d4839eda2ed59abbe0a4",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_d4839eda2ed59abbe0a4",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "human_rewrite_human_web_8bd8019645db4f8def3cf384",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_9e4b8ebafc3b14f9f8c6",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_9e4b8ebafc3b14f9f8c6",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "paraphrase_llm_web_36a4ef1caff0d81ff6d8ffd4",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 1.0083217753120666
+  },
+  {
+    "id": "paraphrase_llm_web_42e41cc3211c43bdaeef292c",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.9305317324185248
+  },
+  {
+    "id": "paraphrase_llm_web_43d591570f859622058710fd",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 1.0528683914510686
+  },
+  {
+    "id": "paraphrase_llm_web_43d591570f859622058710fd",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "paraphrase_llm_web_43d591570f859622058710fd",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "paraphrase_llm_web_d0a7a2bdc3048134def52183",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "paraphrase_llm_web_e1e74eee0178a9e139d816a7",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.9292364990689013
+  },
+  {
+    "id": "paraphrase_llm_web_e1e74eee0178a9e139d816a7",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.9098696461824953
+  },
+  {
+    "id": "ood_llm_ood_human_a793d970c7fe7600bfde",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_a9992859207cfcdf4952",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_aa7e92dfb55dc28c1e77",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_c840ec2059f17be42721",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_a793d970c7fe7600bfde",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_a9992859207cfcdf4952",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_aa7e92dfb55dc28c1e77",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_c840ec2059f17be42721",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_a793d970c7fe7600bfde",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_a9992859207cfcdf4952",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_aa7e92dfb55dc28c1e77",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_c840ec2059f17be42721",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_d418f65ef445305559ca",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.5769728331177232
+  },
+  {
+    "id": "ood_llm_ood_human_da09beb20ad72d58ca61",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.5523657628920787
+  },
+  {
+    "id": "ood_llm_ood_human_e25292dfaa4786a734f9",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.10863874345549739
+  },
+  {
+    "id": "ood_llm_ood_human_f4492b7ad6429213fd52",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.4106280193236715
+  },
+  {
+    "id": "ood_llm_ood_human_d418f65ef445305559ca",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.4482535575679172
+  },
+  {
+    "id": "ood_llm_ood_human_da09beb20ad72d58ca61",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.3700159489633174
+  },
+  {
+    "id": "ood_llm_ood_human_e25292dfaa4786a734f9",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.806282722513089
+  },
+  {
+    "id": "ood_llm_ood_human_f4492b7ad6429213fd52",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.2570048309178744
+  },
+  {
+    "id": "ood_llm_ood_human_d418f65ef445305559ca",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.6274256144890039
+  },
+  {
+    "id": "ood_llm_ood_human_da09beb20ad72d58ca61",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.4003189792663477
+  },
+  {
+    "id": "ood_llm_ood_human_e25292dfaa4786a734f9",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.10863874345549739
+  },
+  {
+    "id": "ood_llm_ood_human_f4492b7ad6429213fd52",
+    "reasons": [
+      "length"
+    ],
+    "length_ratio": 0.26280193236714977
+  },
+  {
+    "id": "ood_llm_ood_human_3d4e08809b00d915d2ac",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.8128681468056185
+  },
+  {
+    "id": "ood_llm_ood_human_58b4b441de61dc07f631",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_9e25ca1ea385108c5f90",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_3d4e08809b00d915d2ac",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.8128681468056185
+  },
+  {
+    "id": "ood_llm_ood_human_9e25ca1ea385108c5f90",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_3d4e08809b00d915d2ac",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.8128681468056185
+  },
+  {
+    "id": "ood_llm_ood_human_9e25ca1ea385108c5f90",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "ood_llm_ood_human_3d4e08809b00d915d2ac",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.9338468509288627
+  },
+  {
+    "id": "ood_llm_ood_human_9e25ca1ea385108c5f90",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.9516407599309153
+  },
+  {
+    "id": "ood_llm_ood_human_3d4e08809b00d915d2ac",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.932487539646579
+  },
+  {
+    "id": "ood_llm_ood_human_9e25ca1ea385108c5f90",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.9956822107081175
+  },
+  {
+    "id": "ood_llm_ood_human_3d4e08809b00d915d2ac",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.9093792478477571
+  },
+  {
+    "id": "ood_llm_ood_human_9e25ca1ea385108c5f90",
+    "reasons": [
+      "language"
+    ],
+    "length_ratio": 0.9300518134715026
+  },
+  {
+    "id": "human_rewrite_human_web_19975d069e74027106a1708a",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  },
+  {
+    "id": "human_rewrite_human_web_1eb440ee5f1bc07887c54358",
+    "reasons": [
+      "copied_source"
+    ],
+    "length_ratio": 1.0
+  }
+]

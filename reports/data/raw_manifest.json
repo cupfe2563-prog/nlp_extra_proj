@@ -1,0 +1,532 @@
+[
+  {
+    "path": "data/raw/external/english_sampling.json",
+    "bytes": 15594,
+    "sha256": "5b5a0039bade4caedc3ed68a466409b2914f363464c9cba40cf9bae53684007b"
+  },
+  {
+    "path": "data/raw/external/fineweb-2_README.md",
+    "bytes": 329009,
+    "sha256": "08d38a7e5cb7aae4b6fcc284fec4dd636ea653e4e5e74ef66a60d9616005b090"
+  },
+  {
+    "path": "data/raw/external/fineweb2_ru_test.parquet",
+    "bytes": 104147671,
+    "sha256": "b26be652265af931e203a7e8a40d249217b672b78a40243b144b0f447a674178"
+  },
+  {
+    "path": "data/raw/external/fineweb_README.md",
+    "bytes": 44256,
+    "sha256": "2fb3e49e8aa62a7429b07b557cc49d578292174843fb6aa561b5fbe6afbff01c"
+  },
+  {
+    "path": "data/raw/external/fineweb_en.parquet",
+    "bytes": 15515574,
+    "sha256": "7294aeb98e8c97ea0b18df3b88a7f239df068dd15dfa8a1377c20e6b106162bd"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-05_171644825.json",
+    "bytes": 309717,
+    "sha256": "b9b0838d4d10465ef6541828323f17145317289154ab7a2c6118c306c50ff754"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-05_199058447.json",
+    "bytes": 342191,
+    "sha256": "90e309a19236c1defa284e424b8b01ea55b6d19a1854ca5589e6037640738e9a"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-05_29885207.json",
+    "bytes": 394591,
+    "sha256": "69fd5a64e59a7a97edd9e3b55516cc537f48045d268be33246b4550d375c863e"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-05_6713773.json",
+    "bytes": 311342,
+    "sha256": "05389d8594aa972098c895daca313ff9141e2d0db7493dd8d1cc8aff2e0685b4"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-05_info.json",
+    "bytes": 2972,
+    "sha256": "1efb87a12af75a3b901e6605b38892a28fe9352dd30a4ce1578da6e84b832722"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-30_119835355.json",
+    "bytes": 340959,
+    "sha256": "e27ab0c1ad970d5ae354aa308cf638ceb0fc82a213fb535f767f888e40724970"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-30_131475314.json",
+    "bytes": 297354,
+    "sha256": "023c07ab51330bccd9e7bb4509eb463fc4e5bfa62bf34d3272a2e4c24691af7f"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-30_147655242.json",
+    "bytes": 290847,
+    "sha256": "65a3bfafdde062f9562ab5d0fc48844acd76715a6b573bafb19656cfdbab7169"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-30_74913853.json",
+    "bytes": 270469,
+    "sha256": "0af6867e33fac4b8f5deda833239c9250af7319b8f35c1afd295abfe62fb971d"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-30_info.json",
+    "bytes": 5785,
+    "sha256": "333f9ed628eacb6380e67cd8566ba902d4a7a1d637c565a3fd4f0c292b4538c3"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-51_181650134.json",
+    "bytes": 329922,
+    "sha256": "5bf911852a8d8e90c0aef1d520058915d442ff2a9becffe7a49c74d255755082"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-51_197694986.json",
+    "bytes": 374361,
+    "sha256": "259b76628889fcd054d2983edf8aa4ee23736ab89b72c39203f0446b22579ca7"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-51_198821483.json",
+    "bytes": 294479,
+    "sha256": "f206b349d19b1ae42b41fd122e9589eae0612518a1949528443c4f9e094bc14e"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-51_27513338.json",
+    "bytes": 312987,
+    "sha256": "260629f65b6eb49acfbebe87c8d85a9fe6110b410db905bfc6ad8d443cfde307"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2018-51_info.json",
+    "bytes": 12869,
+    "sha256": "aaa80017163b0c85fe7a6bae5551c80731af684510649cd2b18c4732eebabee3"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-04_113258777.json",
+    "bytes": 398902,
+    "sha256": "933d667b97eeff6a53b0ca4f7b5d2698642459eb215d6b5508477c38489096ee"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-04_146395715.json",
+    "bytes": 273239,
+    "sha256": "21a8a1242de520b20322b3f45b4ac785ddb1d07274af55132231a164c563ba25"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-04_158509126.json",
+    "bytes": 317180,
+    "sha256": "e0e982ec16d6331f5c860bcd1d300d77f38eda346ba9c8b15fb04f4355cf90f3"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-04_23337464.json",
+    "bytes": 378016,
+    "sha256": "de83f52f5a200925605143479f33808f94d51c3024e30cec0b173e960ecf866a"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-04_info.json",
+    "bytes": 2726,
+    "sha256": "1c14a464aa7a1507ac1ef1ff43f0cad036b206581363d57a966aafa5f42c730f"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-30_25151125.json",
+    "bytes": 278209,
+    "sha256": "573db3fe747072de4e20908531d7a86440a47865ac2510368001d76da5c7c7da"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-30_58690184.json",
+    "bytes": 380354,
+    "sha256": "0324421bcc83e8cde198c782f03e8978cd0ef26c5c7528370f4a3761b3a69be7"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-30_7998630.json",
+    "bytes": 400973,
+    "sha256": "f0cd851c37196cbc86373af7a536daaa26e80f920dcde7d59dba99b75420298a"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-30_8531599.json",
+    "bytes": 327095,
+    "sha256": "dec5e519e6e4eef9e901a994fe110a1a56f8fb13e8ad3f5ab16f3ea2ee173c68"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-30_info.json",
+    "bytes": 3937,
+    "sha256": "660ce35b94c26c29e423fe67b7c923d6376870a659bf1affec3b59b3e13c39e5"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-51_135655277.json",
+    "bytes": 372043,
+    "sha256": "965d0369917b8f39f2bfc1c895fbcff48c8ac10ff070ff4f1e5c9c264b0bd9da"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-51_161603172.json",
+    "bytes": 322515,
+    "sha256": "e9b1ec87d26ff17a8a1a8fa5263832645fdff8a3ee9666676e2b8927ab69c4aa"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-51_62454433.json",
+    "bytes": 376635,
+    "sha256": "433199cd92592ba7920e0701fce9633ddc719accdca9ca6aac3eed5756e684eb"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-51_7123195.json",
+    "bytes": 363472,
+    "sha256": "820cd62553321e62af402982640537f6905db9a3f69c1bff363d513946e3be4a"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2019-51_info.json",
+    "bytes": 2375,
+    "sha256": "b952da30c04b84e2315c408a6c1be667bac77d475a84a3c214746317fc9660f1"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-05_150658074.json",
+    "bytes": 390295,
+    "sha256": "0bdb76714e03108ba6223fbc0d8f642c62c6a9f7fd29e36768da9a93ade2eabc"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-05_174452024.json",
+    "bytes": 334660,
+    "sha256": "0e79de3cac621fe1db0edd7724787b78c5eb090b1fe37568c86813c2349aba1d"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-05_192205051.json",
+    "bytes": 368940,
+    "sha256": "30a617e33ae794694279790bffca3d6f247e01d16008d39d3da1d734b0a01001"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-05_53375074.json",
+    "bytes": 360297,
+    "sha256": "fb3ca42294a3d5e7b0be6736130dd68518f13afaf364c5492de0a1d1c4ecce9c"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-05_info.json",
+    "bytes": 4659,
+    "sha256": "766b91c5de007ef3d0aa5cbffb29338092d699375a6e617ee4f70e2fd351d506"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-29_112613994.json",
+    "bytes": 284051,
+    "sha256": "52caf082553ed859e8f1ddf98a53a1a72405091e226dbfc5fb04e6bfa0585e33"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-29_146281615.json",
+    "bytes": 348403,
+    "sha256": "5ee2e3c0be2c97102b12593a9cbb29e352efec0a272d9aa66b6558b2215c6686"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-29_188260488.json",
+    "bytes": 327369,
+    "sha256": "25de6c8f053aefbd87b0e415188a6d6ffe239ab2730f16ef1bb5daeb7e89892d"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-29_59174078.json",
+    "bytes": 509734,
+    "sha256": "156d262af640535d66a92fef72abf0700496cb57a840378e979d744620bc0a33"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-29_info.json",
+    "bytes": 9689,
+    "sha256": "9df9a81ce13f8b40cd83799c3543a49aade3f74459fe4e2f863fcaae1a041721"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-50_120583634.json",
+    "bytes": 297797,
+    "sha256": "6a6e8438ab2e7f0818097b6a31b2c8256eaa5854efc009efb79f2c691defe773"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-50_158179802.json",
+    "bytes": 412687,
+    "sha256": "a6b49d84560fb9d9424012ab4cf981095c59f827674e4254b31ecb16255e5add"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-50_217279832.json",
+    "bytes": 379245,
+    "sha256": "138f56bb5e7754abebe67386dfe14fd49947fc70ea0188b9376751851581bff9"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-50_74676249.json",
+    "bytes": 315019,
+    "sha256": "3988a64619b9e547fcf3b53438858c36df801c84fd93216859b48d9a9a78e8e1"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2020-50_info.json",
+    "bytes": 4681,
+    "sha256": "ee99743ad807717c8607f52eb3e78ac88970424dbfa7baa6ea1d41e7c0c4dd34"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-04_182670606.json",
+    "bytes": 382664,
+    "sha256": "7e1770eaf7c738686680471043369f2ace7b5f839f83f28e57d9096b93253d82"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-04_226889378.json",
+    "bytes": 302579,
+    "sha256": "255748a693fad4fda4d7a704df8a179ed8ec95e84c471fe0be6f88a9dd8bd958"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-04_3488995.json",
+    "bytes": 343424,
+    "sha256": "f45ecff1e70a347340190cc16214c3dacd2cbb8924249a356b514154caf9ab61"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-04_85716440.json",
+    "bytes": 373464,
+    "sha256": "c1eeef5baa7903a78106af1177c1b0d45dd6769d4cb1c70838c3339482cce98a"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-04_info.json",
+    "bytes": 2415,
+    "sha256": "7bcd91d596299027f641bc454386a5a52532ea92759ea12e2ef2b19acb326a3b"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-25_204948894.json",
+    "bytes": 353149,
+    "sha256": "a161f29db1c6eed91d025ba7765da7a18755564d94d7a44dcd76597d4e3a2046"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-25_41736211.json",
+    "bytes": 407341,
+    "sha256": "de5646ec45665a1e2c61ce023b8647e3b22b1af78283b64fcb12ae4cb8111baa"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-25_57797847.json",
+    "bytes": 367494,
+    "sha256": "33d0d1c73bcf6d8b7c6e47233ce965274110d6f03ceb1163da956a53610daf3e"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-25_74590520.json",
+    "bytes": 335954,
+    "sha256": "c753af8201738fbebed73a1dddcc16baad3119b7e8982e30a91faa6bfb7d6eb4"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-25_info.json",
+    "bytes": 2341,
+    "sha256": "3b695eb5e99b5a4b933d03d50916090bdc1cba12b5f8edbe3d755d8d2bd7817c"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-49_101985959.json",
+    "bytes": 321144,
+    "sha256": "0f91385b7e788cd0b8ae00c29aa284c355366d559572dc98f6f7262495c839b7"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-49_24896273.json",
+    "bytes": 306337,
+    "sha256": "bc47b9b9dec6e24ee205707fe2d02e136e08fb51374b978bbcd412bc9981ec2c"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-49_27436862.json",
+    "bytes": 566303,
+    "sha256": "eb36cf8bdfa19cc93657aef66345cdc8fc0475fc7518fa4a1e2abacf72a2b2d0"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-49_90353911.json",
+    "bytes": 383614,
+    "sha256": "3e1154706022f8c484403cd680728a013a393a679b76047b26b21242c3ff0285"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2021-49_info.json",
+    "bytes": 2320,
+    "sha256": "2664660b88bba35cf9435c5c1345270b516b6af3a6ca4e0a131898797bc1087c"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-05_227497537.json",
+    "bytes": 464240,
+    "sha256": "e867b480a609e664ce329e5eb0e62e22fc4a428efe258443404c4004a6ea33ad"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-05_25962105.json",
+    "bytes": 464029,
+    "sha256": "4af573084edc53c996edac5c43974899ac2697af3f8e2e3b28cb9aff884fbaf6"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-05_92329911.json",
+    "bytes": 382495,
+    "sha256": "981095ede2e14748c4508813d5c50acd4fd24c0338c02dbd7505e15bb11c792e"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-05_96362792.json",
+    "bytes": 350840,
+    "sha256": "1e97f40b3e1e7190551370d5fdb3df29c86f49a4df2e81b7945de87231c1fa75"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-05_info.json",
+    "bytes": 2166,
+    "sha256": "3843c770125828978bc89468818be1ffb10e92c6042b83dab7d66025719f9020"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-33_11663638.json",
+    "bytes": 350417,
+    "sha256": "7f5e85c5ece36547d948bae04cfd8d7af05a62fc74fee342fb84220b9b72c562"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-33_162061472.json",
+    "bytes": 449220,
+    "sha256": "7596efe9967090063aba17c861082578f5da2893f02b9fb2cb95f8495f1a5e89"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-33_195885885.json",
+    "bytes": 309926,
+    "sha256": "c3540e8a1430f04c6989e456aba0746bb56303e09f065ed4095cf4b6800b352a"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-33_71006778.json",
+    "bytes": 307871,
+    "sha256": "01415287574a6213d73d0a0b5ec239e9aa061e6c1b1919193b5e3c281031f3f3"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-33_info.json",
+    "bytes": 6739,
+    "sha256": "7544a84b3e8a722a8f402143978d88493207cce620eca514eddbf3b6d2eb3acd"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-49_203224098.json",
+    "bytes": 346412,
+    "sha256": "5a2639c893c6670d045485c2137b3139741916b60f367ec91791740dc93bd075"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-49_246651852.json",
+    "bytes": 409068,
+    "sha256": "fa7c7f68f7471ca997ef529514a827f8fe954e2cf100665f2550f85e4cc610c7"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-49_287885264.json",
+    "bytes": 429849,
+    "sha256": "c732d7db97644a1f41de9daceef1d82df5537c8229e2df4c72434444f66b8c67"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-49_67015535.json",
+    "bytes": 391739,
+    "sha256": "91069d34b71437c6e9960bddf51920d4d873a63de42428e978553ef5c817e1b6"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2022-49_info.json",
+    "bytes": 9532,
+    "sha256": "895417d1f5e8f78484ef90fa27b08c7994de64bd89db2bc8c937343fb1ac108a"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-06_157398888.json",
+    "bytes": 360615,
+    "sha256": "e8466268db2dcd56142565bf4ec0b7accd044b5c6f868fdf2069fe508cc697e9"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-06_194151326.json",
+    "bytes": 425191,
+    "sha256": "3ec23012048e6eac1df60d46d3df48fc4a1082201b3c8275fb25290a921934e3"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-06_296374558.json",
+    "bytes": 458237,
+    "sha256": "2138fcb312c4517432a44cc1c9941c20fd8bcea16ee14743971e26cad37850a5"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-06_42305533.json",
+    "bytes": 468613,
+    "sha256": "01211e7db63ef571114f3f037b5475949664c7773bef45fae9eb6cee4090b85b"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-06_info.json",
+    "bytes": 10746,
+    "sha256": "19ac52c0628331723b29dc84fdb87cb33f2235d12f50ec3f3fa4841287f0793e"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-23_103234149.json",
+    "bytes": 422075,
+    "sha256": "2c67946d6f5ec6eb32efb6af8f33ac5e3412f85230f9e6cbc8461bc9e7d030ae"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-23_122351953.json",
+    "bytes": 416956,
+    "sha256": "e8041e7cb11633512a982225e4c26f86a8d79309a18fdfaaccb54b50ccdaa58a"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-23_24601779.json",
+    "bytes": 399463,
+    "sha256": "fea9cbc68c440bc34137d80861dd1a688359c0bf393cbd1be94ee3c1da050315"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-23_37342138.json",
+    "bytes": 350555,
+    "sha256": "bbf2223b41b14a734c39d2e8d7881d2f5e1b4665da8553b6cb065b4aa0508244"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-23_info.json",
+    "bytes": 1906,
+    "sha256": "1bc9949212373003243516df5d7af9370223c52d05c4b25598d85b84f18f276f"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-50_124978655.json",
+    "bytes": 314890,
+    "sha256": "08edab09e0b9028dd94c13d3b08a8a82fdb227a118969d11bb0a6345a9269500"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-50_155363977.json",
+    "bytes": 420970,
+    "sha256": "d1b307d2a89b85b8bbe4c3ba6edb5e957831a7c2be7223a1cfcedffc8a5b58d2"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-50_42837990.json",
+    "bytes": 345402,
+    "sha256": "76fa6ee048dfb6b270c0be296ce37dbdff803078534e31c443ff04d77b1944fa"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-50_54224730.json",
+    "bytes": 367482,
+    "sha256": "e89d19198bc85f69f7e9627dba284d339ba7cd17e4c1665dc30254af99a590b7"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2023-50_info.json",
+    "bytes": 6033,
+    "sha256": "6a8d4bedc686dab9a66a81e98553264738832721e0d5fba9f905a295b04620da"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2024-10_149235943.json",
+    "bytes": 430353,
+    "sha256": "ee92388873f00afd8c0ff9b4698042d8563b71887ca451b01d528193675fc8dd"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2024-10_195867784.json",
+    "bytes": 325097,
+    "sha256": "2dbbf76ba2d9d8515f125d1d13ce54f1c4bd67e1a5334a83bec586346a19cdb5"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2024-10_204078714.json",
+    "bytes": 479776,
+    "sha256": "07e92255c5d0f5a9cbce0f524b6b6fad271e22cdf6cf7f77e32cd7b43da5e159"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2024-10_243422802.json",
+    "bytes": 422921,
+    "sha256": "8c335cc006055fe64909643b80406067ae718a08e0cf74cf10c78cc1e00785e4"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2024-10_info.json",
+    "bytes": 6099,
+    "sha256": "6c52437a370759cea7f4def410593469a63e94cfc96cca2b49d5033a114e80e8"
+  },
+  {
+    "path": "data/raw/external/fineweb_en_pages/CC-MAIN-2024-33_info.json",
+    "bytes": 5914,
+    "sha256": "a507793765ea0af9ffab1ae6724558add059b265bd4e352ef958819ff36b718b"
+  },
+  {
+    "path": "data/raw/official/baseline_tfidf.py",
+    "bytes": 2134,
+    "sha256": "2e429bacbde94fafe1e6a30c8b1f97631f3f6805be807903b3d2ffb6bcb47c10"
+  },
+  {
+    "path": "data/raw/official/evaluate.py",
+    "bytes": 3868,
+    "sha256": "7b9b3e690fc76c4cb515ac1b1e89d462c532aef6cdb701aac9ace7b4ed608570"
+  },
+  {
+    "path": "data/raw/official/public.parquet",
+    "bytes": 8848672,
+    "sha256": "00ac2e5e4f4941e6c81376557e1fad03df5c867fe8c4114728b833f97f911007"
+  },
+  {
+    "path": "data/raw/official/sample_input.jsonl",
+    "bytes": 131038,
+    "sha256": "8d1d1cddf06efc9ffc474e92b90440255ef9bfe2a95a3184ce1fd99cba20e1b7"
+  },
+  {
+    "path": "data/raw/official/sample_predictions.csv",
+    "bytes": 778,
+    "sha256": "1f3513dc2567e90a0e4401b1a0e9bc7f86871358e8a7273f28a78340c9fc03df"
+  }
+]

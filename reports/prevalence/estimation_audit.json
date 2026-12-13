@@ -1,0 +1,12 @@
+{
+  "documents": 13400,
+  "domains": 12417,
+  "top_domains": 20,
+  "domain_n_min": 5,
+  "domain_n_max": 17,
+  "primary_estimates": 334,
+  "missing_domain_year_language_cells": 208,
+  "invalid_nonempty_primary_estimates": 0,
+  "confidence_intervals": false,
+  "api_calls": 0
+}

@@ -1,0 +1,4 @@
+fold,method,val_n,val_pr_auc,val_f1,threshold,params
+0,llm_judge,593,0.744539254530747,0.6808510638297872,0.07,meta/muse-ember-1.1:free
+1,llm_judge,593,0.6895152717388824,0.6153846153846154,0.12,meta/muse-ember-1.1:free
+2,llm_judge,593,0.790541785866874,0.717391304347826,0.12,meta/muse-ember-1.1:free

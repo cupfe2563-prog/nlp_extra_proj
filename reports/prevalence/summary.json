@@ -1,0 +1,10 @@
+{
+  "status": "analysis_complete",
+  "sanity_check": "failed",
+  "prevalence_interpretation": "conditional_only",
+  "documents": 13400,
+  "top_domains": 20,
+  "api_calls": 0,
+  "confidence_intervals": false,
+  "method": "tfidf"
+}

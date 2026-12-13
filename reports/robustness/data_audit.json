@@ -1,0 +1,20 @@
+{
+  "documents": 278,
+  "sources": 49,
+  "variants": {
+    "original": 40,
+    "short_middle": 40,
+    "short_prefix": 40,
+    "short_suffix": 40,
+    "ood_human": 29,
+    "ood_rewrite": 29,
+    "human_proofread": 20,
+    "human_rewrite": 20,
+    "paraphrase": 20
+  },
+  "training_group_overlap": false,
+  "planned_ood_sources": 32,
+  "new_ood_sources": 29,
+  "excluded_ood_sources": 3,
+  "api_generated": 89
+}

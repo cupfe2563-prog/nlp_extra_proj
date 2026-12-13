@@ -1,0 +1,11 @@
+method,variant,n,human_original_fpr,flagged_share_after,mean_score_change,metric_if_human,metric_if_llm
+tfidf,human_rewrite,20,0.45,0.4,0.04660084047350922,FPR,TPR
+tfidf,human_proofread,20,0.45,0.45,0.0014722274113938305,FPR,TPR
+features,human_rewrite,20,0.4,0.7,0.13548957605055081,FPR,TPR
+features,human_proofread,20,0.4,0.4,-0.0012980159429414704,FPR,TPR
+embeddings,human_rewrite,20,0.4,0.4,0.041574623185082295,FPR,TPR
+embeddings,human_proofread,20,0.4,0.45,0.03638420649926545,FPR,TPR
+hybrid,human_rewrite,20,0.15,0.35,0.1373139392355764,FPR,TPR
+hybrid,human_proofread,20,0.15,0.15,0.020438361648092925,FPR,TPR
+llm_judge,human_rewrite,20,0.15,0.45,0.1055,FPR,TPR
+llm_judge,human_proofread,20,0.15,0.4,0.05349999999999999,FPR,TPR

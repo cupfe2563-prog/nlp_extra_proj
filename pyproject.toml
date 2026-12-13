@@ -1,0 +1,50 @@
+[project]
+name = "llm-text-detector"
+version = "0.1.0"
+description = "Учебный проект: детекция LLM-текстов и анализ веб-корпуса"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "datasketch==2.0.0",
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "pyarrow==26.0.1",
+    "requests==2.34.2",
+    "scikit-learn==1.10.0",
+    "scipy==1.18.1",
+]
+
+[project.optional-dependencies]
+training = [
+    "torch==2.15.0",
+    "transformers==5.27.1",
+    "sentencepiece==0.2.3",
+    "safetensors==0.8.0",
+    "huggingface-hub==2.7.0",
+    "matplotlib==3.11.2",
+]
+
+[dependency-groups]
+dev = ["ruff", "pyright"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.pyright]
+include = ["src", "predict.py"]
+pythonVersion = "3.12"
+venvPath = "."
+venv = ".venv"
+typeCheckingMode = "basic"
+useLibraryCodeForTypes = false

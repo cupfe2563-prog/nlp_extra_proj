@@ -1,0 +1,89 @@
+{
+  "destination": "course_project_report",
+  "uncertainty": "none_by_user_request",
+  "matplotlib": "3.11.2",
+  "sources": [
+    {
+      "path": "reports/prevalence/year_lang.csv",
+      "sha256": "86d910aa2860256204da5face7beaa892a228857f856fefd5b3c1afa213e17dd"
+    },
+    {
+      "path": "reports/prevalence/sanity_by_year.csv",
+      "sha256": "0b167d0efb1c676c309743d7028fbe4801bcfcf1149fe22e5b6ff852e1163873"
+    },
+    {
+      "path": "reports/prevalence/estimates_all.csv",
+      "sha256": "0b5061fc5f84de9cf7ac5bea0ba00482462e0faf4bcd7a386e062060a9bc88e7"
+    },
+    {
+      "path": "reports/prevalence/domain.csv",
+      "sha256": "64933706eeebc9d77a05820e97684540b72b30f9222021f06e6da360500ee4ff"
+    },
+    {
+      "path": "reports/prevalence/domain_selection.csv",
+      "sha256": "e2591da57c689f877fe98ea5bd17615586782c055b797afec1ca61390cdae7f9"
+    }
+  ],
+  "figures": [
+    {
+      "name": "year_language",
+      "files": [
+        "reports/figures/prevalence/year_language.png"
+      ],
+      "description": "EN и RU: доля положительных голосов и условная поправка по годам; n указан у каждого года. Ранние значения не близки к нулю.",
+      "png_pixels": [
+        3300,
+        1350
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "name": "sanity_check",
+      "files": [
+        "reports/figures/prevalence/sanity_check.png"
+      ],
+      "description": "В ранние годы наблюдаемая доля положительных голосов выше FPR, перенесённого с публичных внешних фолдов с учётом длины и языка.",
+      "png_pixels": [
+        3000,
+        1260
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "name": "calibration_scenarios",
+      "files": [
+        "reports/figures/prevalence/calibration_scenarios.png"
+      ],
+      "description": "Три способа калибровки. Для RU собственный тест не даёт устойчивой поправки по заранее выбранному порогу Youden; отсутствующие значения не заменены нулями.",
+      "png_pixels": [
+        3000,
+        1350
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "name": "domains",
+      "files": [
+        "reports/figures/prevalence/domains.png"
+      ],
+      "description": "Крупнейшие домены по числу доступных страниц. Слева положительные голоса, справа исходная поправка; видны значения ниже нуля и выше 100%. Порядок задан размером выборки, не результатом детектора.",
+      "png_pixels": [
+        3300,
+        2400
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  ]
+}

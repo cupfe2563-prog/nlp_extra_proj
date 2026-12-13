@@ -1,0 +1,11 @@
+{
+  "public_documents": 4113,
+  "own_test_documents": 40,
+  "public_folds": 3,
+  "public_primary_fallback_strata": [
+    "ru:<1k",
+    "ru:>=8k"
+  ],
+  "invalid_selected_rows": 4,
+  "calibration_group_leakage": false
+}

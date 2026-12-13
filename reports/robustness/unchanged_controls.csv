@@ -1,0 +1,6 @@
+method,n,flagged_before,flagged_after,mean_abs_score_change,max_abs_score_change,changed_decisions
+tfidf,7,3,3,0.0,0.0,0
+features,7,3,3,0.0,0.0,0
+embeddings,7,2,2,0.0,0.0,0
+hybrid,7,2,2,0.0,0.0,0
+llm_judge,7,0,4,0.08571428571428572,0.21999999999999997,4

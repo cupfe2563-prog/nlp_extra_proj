@@ -1,0 +1,15 @@
+{
+  "years": [2018, 2019, 2020, 2021, 2022, 2023, 2024],
+  "languages": ["en", "ru"],
+  "length_edges": [1000, 3000, 8000],
+  "length_names": ["<1k", "1k-3k", "3k-8k", ">=8k"],
+  "batch_size": 128,
+  "top_domains": 20,
+  "minimum_calibration_per_class_fold": 10,
+  "minimum_youden": 0.1,
+  "small_domain_n": 30,
+  "pre_chatgpt_last_year": 2021,
+  "primary_scenario": "public_lang_length",
+  "sensitivity_scenarios": ["public_lang_only", "own_test_deployed"],
+  "bootstrap_samples": 0
+}

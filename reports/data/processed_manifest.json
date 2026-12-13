@@ -1,0 +1,32 @@
+[
+  {
+    "path": "data/processed/cc_unlabeled.parquet",
+    "bytes": 50129123,
+    "sha256": "1e5f337d0a35d7c801492a2884da9c44df204d1fadb1a0654f7d6908b5cf70b6"
+  },
+  {
+    "path": "data/processed/corpus.parquet",
+    "bytes": 355946,
+    "sha256": "b44320de389148ec7abe4a808e7e71d76e3aed2b0154e75a9b8bb423fb0c30cb"
+  },
+  {
+    "path": "data/processed/generation_sources.parquet",
+    "bytes": 428112,
+    "sha256": "b7a8366ae11c33f8946ac236ac42377e04c0e4fe9a02bc709712517b72e33ddd"
+  },
+  {
+    "path": "data/processed/human.parquet",
+    "bytes": 430115,
+    "sha256": "ac867c45be8247fc4d20034866c5937fa83139e9d566da53817c82dd10e47566"
+  },
+  {
+    "path": "data/processed/public_grouped.parquet",
+    "bytes": 9510329,
+    "sha256": "15d063e8a9e48ab6c8910a83a724de5168479bce0b0dbfbd7cc3af349ab44b51"
+  },
+  {
+    "path": "data/processed/test.parquet",
+    "bytes": 62577,
+    "sha256": "36c1cb85087478dc991beefc25080b48b37568c243ab4443ec720230e5dae76e"
+  }
+]

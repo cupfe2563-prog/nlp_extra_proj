@@ -1,0 +1,15 @@
+{
+  "method": "hybrid",
+  "threshold": 0.469673137099456,
+  "selection_rule": "mean inner-validation PR-AUC",
+  "validation_pr_auc": {
+    "embeddings": 0.6940960844785176,
+    "features": 0.7348878835434128,
+    "hybrid": 0.9180014559205003,
+    "tfidf": 0.8366299957448411
+  },
+  "folds": 3,
+  "encoder_dir": "models/encoder",
+  "max_chars": 6000,
+  "test_used_for_selection": false
+}

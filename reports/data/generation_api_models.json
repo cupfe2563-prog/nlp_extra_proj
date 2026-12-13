@@ -1,0 +1,256 @@
+[
+  {
+    "id": "meta/muse-ember-1.1:free",
+    "name": "Meta: Muse Ember 1.1 (free)",
+    "created": 1796741635,
+    "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+    "architecture": {
+      "modality": "text+image+file+audio+video->text",
+      "input_modalities": [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio",
+        "pdf"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other"
+    },
+    "top_provider": {
+      "is_moderated": false,
+      "context_length": 1048576,
+      "max_completion_tokens": 524288
+    },
+    "pricing": {
+      "prompt": "0",
+      "completion": "0",
+      "discount": 0
+    },
+    "context_length": 1048576,
+    "per_request_limits": null,
+    "supported_parameters": [
+      "include_reasoning",
+      "max_tokens",
+      "reasoning",
+      "reasoning_effort",
+      "repetition_penalty",
+      "response_format",
+      "seed",
+      "structured_outputs",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_k",
+      "top_p"
+    ],
+    "expiration_date": null,
+    "inference_provider_ids": [
+      "google-vertex",
+      "meta"
+    ],
+    "isFree": true,
+    "mayTrainOnYourPrompts": true,
+    "opencode": {
+      "ai_sdk_provider": "openai",
+      "variants": {
+        "minimal": {
+          "reasoning": {
+            "enabled": true,
+            "effort": "minimal"
+          }
+        },
+        "low": {
+          "reasoning": {
+            "enabled": true,
+            "effort": "low"
+          }
+        },
+        "medium": {
+          "reasoning": {
+            "enabled": true,
+            "effort": "medium"
+          }
+        },
+        "high": {
+          "reasoning": {
+            "enabled": true,
+            "effort": "high"
+          }
+        },
+        "xhigh": {
+          "reasoning": {
+            "enabled": true,
+            "effort": "xhigh"
+          }
+        },
+        "max": {
+          "reasoning": {
+            "enabled": true,
+            "effort": "max"
+          }
+        }
+      },
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "name": "NVIDIA: Nemotron 3 Ultra (free)",
+    "created": 1780551208,
+    "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...\n\n**Terms of service** For NVIDIA free endpoints (Super/Ultra/etc): Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services. The logged session data for improvement purposes is not linked to your identity or any persistent identifier. For more information about our data processing practices, see our [Privacy Policy](https://www.nvidia.com/en-us/about-nvidia/privacy-policy/). By interacting with this endpoint, you consent to our collection, recording, and use of such information and the [NVIDIA API Trial Terms of Service](https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf).",
+    "architecture": {
+      "modality": "text->text",
+      "input_modalities": [
+        "text"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other"
+    },
+    "top_provider": {
+      "is_moderated": false,
+      "context_length": 1000000,
+      "max_completion_tokens": 65536
+    },
+    "pricing": {
+      "prompt": "0",
+      "completion": "0",
+      "discount": 0
+    },
+    "context_length": 1000000,
+    "per_request_limits": null,
+    "supported_parameters": [
+      "include_reasoning",
+      "max_tokens",
+      "reasoning",
+      "reasoning_effort",
+      "seed",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_p"
+    ],
+    "expiration_date": null,
+    "inference_provider_ids": [
+      "nvidia"
+    ],
+    "isFree": true,
+    "mayTrainOnYourPrompts": true,
+    "opencode": {
+      "variants": {
+        "none": {
+          "reasoning": {
+            "enabled": false,
+            "effort": "none"
+          }
+        },
+        "medium": {
+          "reasoning": {
+            "enabled": true,
+            "effort": "medium"
+          }
+        },
+        "high": {
+          "reasoning": {
+            "enabled": true,
+            "effort": "high"
+          }
+        }
+      },
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "medium",
+            "high"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+    "created": 1777393095,
+    "description": "NVIDIA Nemotron™ 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and...\n\n**Terms of service** For NVIDIA free endpoints (Super/Ultra/etc): Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services. The logged session data for improvement purposes is not linked to your identity or any persistent identifier. For more information about our data processing practices, see our [Privacy Policy](https://www.nvidia.com/en-us/about-nvidia/privacy-policy/). By interacting with this endpoint, you consent to our collection, recording, and use of such information and the [NVIDIA API Trial Terms of Service](https://assets.ngc.nvidia.com/products/api-catalog/legal/NVIDIA%20API%20Trial%20Terms%20of%20Service.pdf).",
+    "architecture": {
+      "modality": "text+image+audio+video->text",
+      "input_modalities": [
+        "text",
+        "audio",
+        "image",
+        "video"
+      ],
+      "output_modalities": [
+        "text"
+      ],
+      "tokenizer": "Other"
+    },
+    "top_provider": {
+      "is_moderated": false,
+      "context_length": 256000,
+      "max_completion_tokens": 65536
+    },
+    "pricing": {
+      "prompt": "0",
+      "completion": "0",
+      "discount": 0
+    },
+    "context_length": 256000,
+    "per_request_limits": null,
+    "supported_parameters": [
+      "include_reasoning",
+      "max_tokens",
+      "reasoning",
+      "seed",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_p"
+    ],
+    "expiration_date": null,
+    "inference_provider_ids": [
+      "nvidia"
+    ],
+    "isFree": true,
+    "mayTrainOnYourPrompts": true,
+    "opencode": {
+      "variants": {
+        "instant": {
+          "reasoning": {
+            "enabled": false,
+            "effort": "none"
+          }
+        },
+        "thinking": {
+          "reasoning": {
+            "enabled": true,
+            "effort": "high"
+          }
+        }
+      },
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ]
+    }
+  }
+]

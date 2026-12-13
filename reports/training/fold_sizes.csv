@@ -1,0 +1,13 @@
+fold,role,n
+0,outer,1371
+0,paired_test,40
+0,train,2397
+0,val,593
+1,outer,1371
+1,paired_test,40
+1,train,2397
+1,val,593
+2,outer,1371
+2,paired_test,40
+2,train,2397
+2,val,593

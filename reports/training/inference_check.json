@@ -1,0 +1,20 @@
+{
+  "method": "hybrid",
+  "sample_documents": 20,
+  "public_documents": 4113,
+  "repeat_scores_exact": true,
+  "repeat_predictions_exact": true,
+  "boundary_whitespace_invariant": true,
+  "own_test_max_score_difference": 4.6854853330557944e-11,
+  "edge_documents": 5,
+  "long_input_characters": 650000,
+  "public_benchmark": {
+    "method": "hybrid",
+    "documents": 4113,
+    "threshold": 0.469673137099456,
+    "seconds": 37.232,
+    "wall_seconds": 38.459
+  },
+  "api_calls": 0,
+  "official_evaluator_passed": true
+}

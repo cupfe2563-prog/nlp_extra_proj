@@ -1,0 +1,67 @@
+[
+  {
+    "path": "data/raw/robustness/code_en.json",
+    "bytes": 264445,
+    "sha256": "b61ef51292e562ec5c0615686922695876c32a4bff9eab804bf60e8e1d51a4bc"
+  },
+  {
+    "path": "data/raw/robustness/code_ru.json",
+    "bytes": 926729,
+    "sha256": "5637e1e626dac02fa19d63c415114b95071d329d4e4819b984659c3fc51a3ee1"
+  },
+  {
+    "path": "data/raw/robustness/forum_en.json",
+    "bytes": 410603,
+    "sha256": "5cb8c9f8224ef1c62e377a74087d904a0e442a8aec08052043719773fbac2a9f"
+  },
+  {
+    "path": "data/raw/robustness/forum_ru.json",
+    "bytes": 417376,
+    "sha256": "a29370295a6a51c0175de88d45efc08ab2e9b2f2456005978f2b98cc7746036f"
+  },
+  {
+    "path": "data/raw/robustness/qa_en.json",
+    "bytes": 198640,
+    "sha256": "09300193174b9af0b3dd4b9c23bff32cbe646bf9da4df7ad8055f1fda2dab2f7"
+  },
+  {
+    "path": "data/raw/robustness/qa_ru.json",
+    "bytes": 248115,
+    "sha256": "efb755d1dac8d7bec58c0fe6c435583dfa763dd6dc7aed1ec3a70b8ee2fce9d1"
+  },
+  {
+    "path": "data/raw/robustness/science_en.json",
+    "bytes": 944211,
+    "sha256": "99639539d992a1507b0ba4836f804538120bf2cab8f65de06f6d2da81121d043"
+  },
+  {
+    "path": "data/raw/robustness/science_ru_42665.html",
+    "bytes": 93949,
+    "sha256": "50b42897dac506a1e9815e37d95b9c9188849d3ff407c9fb2df75fd4facbf7b9"
+  },
+  {
+    "path": "data/raw/robustness/science_ru_42666.html",
+    "bytes": 91016,
+    "sha256": "2e85ae263b108d663805f04ba20f48ed482e4961bdf985d63d1b8f3f708c99cd"
+  },
+  {
+    "path": "data/raw/robustness/science_ru_42667.html",
+    "bytes": 90058,
+    "sha256": "18e4ca701170131b41a7a0e481fd2ef7c7af2f49de1795545d5655b89e31419e"
+  },
+  {
+    "path": "data/raw/robustness/science_ru_42668.html",
+    "bytes": 87809,
+    "sha256": "1f3adb561befaaddf3d6ae06b0da4bd9aca2df12d02d20c420e1d842571ebd71"
+  },
+  {
+    "path": "data/raw/robustness/science_ru_license.html",
+    "bytes": 33173,
+    "sha256": "3ec6f06adb57b58234ca9aa8ddd33282ffa2d6f9a9d7ed45dc57b0c5cefcdb88"
+  },
+  {
+    "path": "data/raw/robustness/science_ru_publisher.json",
+    "bytes": 14341,
+    "sha256": "00d14284c1d7d63b85c824c190b947ab4e99de5986685f47c6f78dbfaac266a6"
+  }
+]

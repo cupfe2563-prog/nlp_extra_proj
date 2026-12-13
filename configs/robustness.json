@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "ood_pairs_per_genre_language": 4,
+  "source_min_chars": 600,
+  "source_max_chars": 2600,
+  "short_chars": 500,
+  "api_batch_size": 4,
+  "attack_model": "meta/muse-ember-1.1:free",
+  "ood_models": ["meta/muse-ember-1.1:free", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"],
+  "min_length_ratio": 0.65,
+  "max_length_ratio": 1.4,
+  "max_attempts": 3,
+  "fallback_attempts": 3,
+  "fallback_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "light_min_char_similarity": 0.85,
+  "short_cut_points": ["prefix", "middle", "suffix"]
+}

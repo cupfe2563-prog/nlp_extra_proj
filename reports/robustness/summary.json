@@ -1,0 +1,22 @@
+{
+  "status": "complete",
+  "logo_generators": 6,
+  "logo_folds": 18,
+  "documents": 278,
+  "generated_documents": 89,
+  "api_responses": 63,
+  "api_cost": 0.0,
+  "planned_ood_pairs": 32,
+  "evaluated_ood_pairs": 29,
+  "excluded_ood_pairs": 3,
+  "confidence_intervals": false,
+  "main_models_changed": false,
+  "main_selection_sha256": "4fdba786c66c55aba936142c05ea3f61e618c3724445372b3f8d7f3f43f81e8d",
+  "methods": [
+    "tfidf",
+    "features",
+    "embeddings",
+    "hybrid",
+    "llm_judge"
+  ]
+}

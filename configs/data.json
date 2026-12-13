@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "pairs_per_language": 72,
+  "cc_docs_per_year": 1000,
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "fineweb_revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+  "fineweb2_revision": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+  "english_pages_per_dump": 4,
+  "page_size": 100,
+  "min_source_chars": 800,
+  "max_source_chars": 2400,
+  "generators": [
+    {
+      "name": "muse-ember-1.1",
+      "family": "muse",
+      "api_model": "meta/muse-ember-1.1:free",
+      "license": "Kilo Gateway and provider API terms"
+    },
+    {
+      "name": "nemotron-3-ultra",
+      "family": "nemotron",
+      "api_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "license": "NVIDIA API Trial Terms of Service"
+    },
+    {
+      "name": "nemotron-3-nano-omni",
+      "family": "nemotron",
+      "api_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "license": "NVIDIA API Trial Terms of Service"
+    }
+  ],
+  "generation": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_attempts": 3,
+    "min_length_ratio": 0.65,
+    "max_length_ratio": 1.4
+  },
+  "api_url": "https://ai-gateway.kilo.ai/api/v1"
+}
